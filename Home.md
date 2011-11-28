@@ -2,7 +2,7 @@
 
 == Some helpful links:
 
-Installing WKHTMLTOPDF https://github.com/worlduniting/bookshop/wiki/Installing-wkhtmltopdf
+Installing WKHTMLTOPDF https://github.com/blueheadpublishing/bookshop/wiki/Installing-wkhtmltopdf
 
 bookshop rubygem page https://rubygems.org/gems/bookshop
 
