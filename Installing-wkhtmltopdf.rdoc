@@ -1,8 +1,8 @@
-= Building WKHTMLTOPDF from Source
+= Installing WKHTMLTOPDF
 
-http://code.google.com/p/wkhtmltopdf/wiki/compilation
+== Building From the Source Code
 
-= Installing WKHTMLTOPDF Binaries
+  http://code.google.com/p/wkhtmltopdf/wiki/compilation
 
 == Mac
 
