@@ -4,7 +4,7 @@
 
 Installing WKHTMLTOPDF https://github.com/blueheadpublishing/bookshop/wiki/Installing-wkhtmltopdf
 
-WKHTMLTOPDF options https://github.com/blueheadpublishing/bookshop/wiki/Installing-wkhtmltopdf
+WKHTMLTOPDF options https://github.com/blueheadpublishing/bookshop/wiki/wkhtmltopdf-options
 
 bookshop rubygem page https://rubygems.org/gems/bookshop
 
