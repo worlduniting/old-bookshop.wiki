@@ -4,6 +4,8 @@
 
 Installing WKHTMLTOPDF https://github.com/blueheadpublishing/bookshop/wiki/Installing-wkhtmltopdf
 
+WKHTMLTOPDF options https://github.com/blueheadpublishing/bookshop/wiki/Installing-wkhtmltopdf
+
 bookshop rubygem page https://rubygems.org/gems/bookshop
 
 Introduction to ERB http://www.stuartellis.eu/articles/erb/
