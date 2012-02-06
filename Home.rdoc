@@ -17,3 +17,5 @@ The boom microformat http://www.alistapart.com/articles/boom
 Working with gems http://asciicasts.com/episodes/245-new-gem-with-bundler
 
 EPUB documentation http://idpf.org/epub
+
+The Basics of Book Design http://en.wikipedia.org/wiki/Book_design
