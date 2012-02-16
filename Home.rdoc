@@ -5,17 +5,21 @@
 Installing WKHTMLTOPDF https://github.com/blueheadpublishing/bookshop/wiki/Installing-wkhtmltopdf
 
 WKHTMLTOPDF options https://github.com/blueheadpublishing/bookshop/wiki/wkhtmltopdf-options
-
-bookshop rubygem page https://rubygems.org/gems/bookshop
+* This is a list of all options which can be passed via the HTTP meta tags for the pdf build
 
 Introduction to ERB http://www.stuartellis.eu/articles/erb/
 
-Thor (our command-line library) http://rubydoc.info/github/wycats/thor
-
-The boom microformat http://www.alistapart.com/articles/boom
-
-Working with gems http://asciicasts.com/episodes/245-new-gem-with-bundler
-
 EPUB documentation http://idpf.org/epub
+* The hard core specs for epub
 
 The Basics of Book Design http://en.wikipedia.org/wiki/Book_design
+* This is a great introduction to the essential components of a book (Preface, Prologue, Foreword, etc.)
+
+Standard HTML/Unicode Special Character Codes http://webdesign.about.com/library/bl_htmlcodes.htm
+* These will be useful for using international letters and other non-letter symbols (like quotes, amper-signs, etc) in your book source code
+
+== For Developers on the bookshop gem
+
+Thor (our command-line library) http://rubydoc.info/github/wycats/thor
+
+Working with gems http://asciicasts.com/episodes/245-new-gem-with-bundler
