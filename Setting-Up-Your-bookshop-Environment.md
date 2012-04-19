@@ -31,9 +31,18 @@ For a free option you can use [Aptana Studio](http://www.aptana.com/products/stu
 
 You can also use any basic web editor like Dreamweaver, Frontpage, Contribute, etc. Since your book is essentially just HTML/CSS/JS, they should all work. We recommend that you install your specific editor's Ruby package.
 
+## Install Kindlegen
+
+In order to build the kindle version of your book, you will need to download the appropriate version of Kindlegen for your operating system.
+
+Go to the Kindle Publishing Program webpage and scroll down to the Kindlegen section. Check the "I agree to terms of use" box and then select the version for your particular platform.
+
+Unzip the downloaded file to the /script folder of your book project. Make sure that the file /script/kindlegen has executable permissions.
+
 # A Common Workflow
 Generally speaking, when working on a book in bookshop, we find that we have the following workflow (applications in use):
 
 1. A Text Editor - where we can edit the book code and other configurations.
 2. A Command-Line Terminal - where we can issue bookshop commands like "bookshop build pdf"
 3. A Browser - where we can view the generate HTML or PDF
+4. Client platforms to test the final builds.
