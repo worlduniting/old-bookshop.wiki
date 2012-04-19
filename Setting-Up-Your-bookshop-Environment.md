@@ -33,11 +33,11 @@ You can also use any basic web editor like Dreamweaver, Frontpage, Contribute, e
 
 ## Install Kindlegen
 
-In order to build the kindle version of your book, you will need to download the appropriate version of Kindlegen for your operating system.
+Due to licensing issues we canot include kindlegen with bookshop. In order to build the kindle version of your book, you will need to download the appropriate version of Kindlegen for your operating system.
 
 Go to the Kindle Publishing Program webpage and scroll down to the Kindlegen section. Check the "I agree to terms of use" box and then select the version for your particular platform.
 
-Unzip the downloaded file to the /script folder of your book project. Make sure that the file /script/kindlegen has executable permissions.
+Unzip the downloaded file to the /script folder of your book project. Make sure that the file /script/kindlegen (or kindlegen.exe) has executable permissions.
 
 # A Common Workflow
 Generally speaking, when working on a book in bookshop, we find that we have the following workflow (applications in use):
