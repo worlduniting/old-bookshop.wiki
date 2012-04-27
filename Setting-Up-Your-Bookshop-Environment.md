@@ -1,18 +1,22 @@
 This tutorial is meant to walk you through the basic setup of an environment for using bookshop on your specific platform.
 
-## Install Ruby
-There are a few options for installing Ruby. We recommend that you read the Ruby Languages site instructions for [installing Ruby on the your platform.](http://www.ruby-lang.org/en/downloads/)
+## 1. Install Ruby
+There are a few options for installing Ruby. We recommend that you read the official Ruby site's instructions for [installing Ruby on the your platform.](http://www.ruby-lang.org/en/downloads/)
 
-You can also consider using [RVM](http://beginrescueend.com/) (Ruby Version Manager), but this is a bit more advanced, for users who need to run different versions of Ruby. RVM only works on Mac and Linux.
+You may also consider using [RVM](http://beginrescueend.com/) (Ruby Version Manager), but this is a bit more advanced, for users who need to run different versions of Ruby. RVM only works on Mac and Linux.
 
-## Gem Install bookshop
+## 2. Install the Bookshop Gem
+Hopefully this is as simple as
+
+    $ gem install bookshop
+
 Rubygems or "Gems" is a package distribution platform for Ruby (one of the main reasons we chose to make bookshop a gem). This allows us to set all of the dependencies of bookshop so that when you install it, everything magically happens for you. It's also cross platform.
 
 If you have already installed Ruby, Rubygems should already be installed (it comes bundled with your Ruby installation). If your version of Ruby or Rubygems is older, you may need to go to your terminal's command-line and issue "gem update --system" to upgrade Rubygems, and then "gem update" to upgrade your local gems.
 
 For the most part, you should be able to install bookshop from the command-line (terminal) by typing "gem install bookshop".
 
-## Install PrinceXML
+## 3. Install PrinceXML
 After the install finishes, you should see a message in your terminal that says:
 
 > Install PrinceXML:
@@ -22,7 +26,7 @@ PrinceXML is the conversion tool that takes the HTML/CSS/JS and turns it into a 
 
 * Of note: PrinceXML is not open source, but they do provide a free license. In other words, you can use the downloaded software for free. The only caveat is that the generated pdf's will have a small logo stamp on the first page. Considering the feature-set of their product, we felt it was a fine tradeoff. If you want to generate a pdf without the logo stamp, you can either buy their license (a bit pricey) or use DocRaptor, which only charges a small monthly fee.
 
-## Choose Your Text Editor
+## 4. Choose Your Text Editor
 At this time we have not integrated bookshop into any particular text-editor. bookshop is strictly used via a terminal's command-line. You will need a text-editor to edit your book's code.
 
 We tend to recommend [Textmate](http://macromates.com/) for Mac users. It is not free, but it is one of the most well-used, especially within the Ruby community, which means you get a lot of great functionality and syntax highlighting.
@@ -30,14 +34,6 @@ We tend to recommend [Textmate](http://macromates.com/) for Mac users. It is not
 For a free option you can use [Aptana Studio](http://www.aptana.com/products/studio3/download) which already comes with Ruby functionality. Or use [Eclipse](http://www.eclipse.org/) with the [RadRails Plugin](http://www.aptana.com/products/radrails/download). Both of these work on any platform.
 
 You can also use any basic web editor like Dreamweaver, Frontpage, Contribute, etc. Since your book is essentially just HTML/CSS/JS, they should all work. We recommend that you install your specific editor's Ruby package.
-
-## Install Kindlegen
-
-Due to licensing issues we canot include kindlegen with bookshop. In order to build the kindle version of your book, you will need to download the appropriate version of Kindlegen for your operating system.
-
-Go to the Kindle Publishing Program webpage and scroll down to the Kindlegen section. Check the "I agree to terms of use" box and then select the version for your particular platform.
-
-Unzip the downloaded file to the /script folder of your book project. Make sure that the file /script/kindlegen (or kindlegen.exe) has executable permissions.
 
 # A Common Workflow
 Generally speaking, when working on a book in bookshop, we find that we have the following workflow (applications in use):
