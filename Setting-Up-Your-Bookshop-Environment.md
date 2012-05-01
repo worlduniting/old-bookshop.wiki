@@ -22,6 +22,8 @@ After the install finishes, you should see a message in your terminal that says:
 > Install PrinceXML:
 > http://www.princexml.com/download/
 
+* Windows users will need to make sure the prince.exe file is in their PATH (which can be edited in the Environmental Variables). The prince.exe command-line file (which bookshop users) is located in the Prince\Engine\bin folder. <i>This should not be confused with the GUI app Prince.exe in the main Prince install folder.</i>
+
 PrinceXML is the conversion tool that takes the HTML/CSS/JS and turns it into a PDF. Go to [their download site for platform specific instructions on installing.](http://www.princexml.com/download/)
 
 * Of note: PrinceXML is not open source, but they do provide a free license. In other words, you can use the downloaded software for free. The only caveat is that the generated pdf's will have a small logo stamp on the first page. Considering the feature-set of their product, we felt it was a fine tradeoff. If you want to generate a pdf without the logo stamp, you can either buy their license (a bit pricey) or use DocRaptor, which only charges a small monthly fee.
