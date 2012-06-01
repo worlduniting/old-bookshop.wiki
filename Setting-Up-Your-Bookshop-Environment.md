@@ -3,6 +3,8 @@ This tutorial is meant to walk you through the basic setup of an environment for
 ## 1. Install Ruby
 There are a few options for installing Ruby. We recommend that you read the official Ruby site's instructions for [installing Ruby on the your platform.](http://www.ruby-lang.org/en/downloads/)
 
+* For Windows users, we suggesting using the Ruby Installer. Here's a link to the exe http://rubyforge.org/frs/download.php/76054/rubyinstaller-1.9.3-p194.exe (Make sure to select "Add Ruby executables to your PATH" during install)
+
 You may also consider using [RVM](http://beginrescueend.com/) (Ruby Version Manager), but this is a bit more advanced, for users who need to run different versions of Ruby. RVM only works on Mac and Linux.
 
 ## 2. Install the Bookshop Gem
