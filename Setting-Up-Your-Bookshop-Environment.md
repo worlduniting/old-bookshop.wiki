@@ -8,9 +8,11 @@ There are a few options for installing Ruby. We recommend that you read the offi
 You may also consider using [RVM](http://beginrescueend.com/) (Ruby Version Manager), but this is a bit more advanced, for users who need to run different versions of Ruby. RVM only works on Mac and Linux.
 
 ## 2. Install the Bookshop Gem
-Hopefully this is as simple as
+Hopefully this is as simple as issuing the following from your command-line
 
     $ gem install bookshop
+
+* For Windows users, you can select "Start Command Prompt with Ruby" under the Ruby folder of your Startup menu.
 
 Rubygems or "Gems" is a package distribution platform for Ruby (one of the main reasons we chose to make bookshop a gem). This allows us to set all of the dependencies of bookshop so that when you install it, everything magically happens for you. It's also cross platform.
 
