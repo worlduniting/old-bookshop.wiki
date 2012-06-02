@@ -1,5 +1,4 @@
-## Publish in Two Steps
-[an example][id]
+## [Publish in Two Steps][publishing]
 
     $ bookshop new demo     # creates a new bookshop project called "demo"
 
@@ -41,4 +40,4 @@ The default directory structure of a generated bookshop project:
 
 Introduction to ERB http://www.stuartellis.eu/articles/erb/
 
-[id]: http://example.com/  "Optional Title Here"
+[publishing]: http://github.com/blueheadpublishing/bookshop/wiki/Bookshop-Basics/  "Publishing in Two Steps"
