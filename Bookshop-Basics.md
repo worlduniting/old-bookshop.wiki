@@ -1,4 +1,4 @@
-## Publish in Two Steps
+## [Publish in Two Steps][publishing]
 
     $ bookshop new demo     # creates a new bookshop project called "demo"
 
