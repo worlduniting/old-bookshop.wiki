@@ -1,25 +1,49 @@
 # Bookshop Documentation Wiki
 
-## Some helpful links:
+## Installing Bookshop
 
-
-Setting Up Your bookshop environment for Mac
-
+### Windows
 Installing PrinceXML http://www.princexml.com/downloads
 
+### MacOS X
+
+### Linux
+
+## Bookshop Basics
+
+### Publish in Three Steps
+
+### The Bookshop Framework
+
+### Ruby/ERB, Import, and Other Helpers
+
 Introduction to ERB http://www.stuartellis.eu/articles/erb/
+
+## Bookshop Concepts: A Separation of Concerns
+The Basics of Book Design http://en.wikipedia.org/wiki/Book_design
+* This is a great introduction to the essential components of a book (Preface, Prologue, Foreword, etc.)
+
+### Content - HTML5
+Standard HTML/Unicode Special Character Codes http://webdesign.about.com/library/bl_htmlcodes.htm
+* These will be useful for using international letters and other symbols (like quotes, ampersigns, etc) in your book source code
+
+### Structure - Microformat
+
+### Style - CSS3
+
+### Build Types - EPUB, KINDLE, PDF, PRINT-PDF
+
+## Bookshop Techniques: Building for Build Types
+
+### Print & PDF
+
+### iBooks/EPUB
 
 EPUB documentation http://idpf.org/epub
 * The hard core specs for epub
 
-The Basics of Book Design http://en.wikipedia.org/wiki/Book_design
-* This is a great introduction to the essential components of a book (Preface, Prologue, Foreword, etc.)
+### Kindle/MOBI
 
-Standard HTML/Unicode Special Character Codes http://webdesign.about.com/library/bl_htmlcodes.htm
-* These will be useful for using international letters and other symbols (like quotes, ampersigns, etc) in your book source code
-
-## For Developers on the bookshop gem
-
-Thor (our command-line library) http://rubydoc.info/github/wycats/thor
+## Contributing to Bookshop
 
 Working with gems http://asciicasts.com/episodes/245-new-gem-with-bundler
