@@ -1,6 +1,4 @@
-## Bookshop Basics
-
-### Publish in Two Steps
+## Publish in Two Steps
 
     $ bookshop new demo     # creates a new bookshop project called "demo"
 
@@ -8,7 +6,7 @@ cd to demo/
 
     $ bookshop build all    # builds the pdf, epub, mobi, and html versions of the demo book
 
-### The Bookshop Framework
+## The Bookshop Framework
 
 The default directory structure of a generated bookshop project:
 
