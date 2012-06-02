@@ -11,7 +11,13 @@ Installing PrinceXML http://www.princexml.com/downloads
 
 ## Bookshop Basics
 
-### Publish in Three Steps
+### Publish in Two Steps
+
+    $ bookshop new demo     # creates a new bookshop project called "demo"
+
+cd to demo/
+
+    $ bookshop build all    # builds the pdf, epub, mobi, and html versions of the demo book
 
 ### The Bookshop Framework
 
