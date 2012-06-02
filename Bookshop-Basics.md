@@ -1,5 +1,6 @@
 ## Publish in Two Steps
-[Publish in Two Steps][publishing]
+[an example][id]
+
     $ bookshop new demo     # creates a new bookshop project called "demo"
 
 cd to demo/
@@ -39,3 +40,5 @@ The default directory structure of a generated bookshop project:
 ### Ruby/ERB, Import, and Other Helpers
 
 Introduction to ERB http://www.stuartellis.eu/articles/erb/
+
+[id]: http://example.com/  "Optional Title Here"
