@@ -9,22 +9,6 @@ Installing PrinceXML http://www.princexml.com/downloads
 
 ### Linux
 
-## Bookshop Basics
-
-### Publish in Two Steps
-
-    $ bookshop new demo     # creates a new bookshop project called "demo"
-
-cd to demo/
-
-    $ bookshop build all    # builds the pdf, epub, mobi, and html versions of the demo book
-
-### The Bookshop Framework
-
-### Ruby/ERB, Import, and Other Helpers
-
-Introduction to ERB http://www.stuartellis.eu/articles/erb/
-
 ## Bookshop Concepts: A Separation of Concerns
 The Basics of Book Design http://en.wikipedia.org/wiki/Book_design
 * This is a great introduction to the essential components of a book (Preface, Prologue, Foreword, etc.)
