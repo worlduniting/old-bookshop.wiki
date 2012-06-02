@@ -1,4 +1,6 @@
 [[Home]]
 
 [[Bookshop-Basics]]
-  [[Bookshop-Basics]](#id-goes-here)
+* Quick Demo - Publishing in Two Steps
+* The Bookshop Framework
+* Ruby/ERB, Importing and Code Helpers
